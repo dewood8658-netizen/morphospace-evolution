@@ -16,5 +16,6 @@ These scripts were developed and tested in Python using a Miniforge environment.
 
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/dewood8658-netizen/morphospace-evolution.git
    cd morphospace-evolution
+   ```
