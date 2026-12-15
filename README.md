@@ -19,3 +19,27 @@ These scripts were developed and tested in Python using a Miniforge environment.
    git clone https://github.com/dewood8658-netizen/morphospace-evolution.git
    cd morphospace-evolution
    ```
+2. **Create and activate the Conda environment:**
+   ```bash
+   conda env create -f environment.yml
+   conda activate grn-alberch-env
+   ```
+
+## Usage
+
+Run each script from the repository root directory to reproduce the manuscript figures:
+
+* **Generate Figure 1** (4-panel 3D morphospace and complexity across generations 0, 20, 60, and 149):
+  ```bash
+  python 4panelmorphGitRep.py
+  ```
+
+* **Generate Figure 2** (4-panel evolutionary dynamics trajectory):
+  ```bash
+  python EvoDevoGRNGitRep.py
+  ```
+
+* **Generate Figure 3** (Growth velocity landscape grid and Spearman rank correlations):
+  ```bash
+  python IntOntoVelocGitRep.py
+  ```
